@@ -1,0 +1,2 @@
+-    if distance_km > 500:
++    if distance_km >= 500:

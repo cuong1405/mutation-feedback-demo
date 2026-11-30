@@ -1,0 +1,42 @@
+=== mutmut_6
+-    if weight_kg <= 0 or distance_km <= 0:
++    if weight_kg <= 0 or distance_km < 0:
+=== mutmut_7
+-    if weight_kg <= 0 or distance_km <= 0:
++    if weight_kg <= 0 or distance_km <= 1:
+=== mutmut_8
+-        raise ValueError("weight and distance must be positive")
++        raise ValueError(None)
+=== mutmut_9
+-        raise ValueError("weight and distance must be positive")
++        raise ValueError("XXweight and distance must be positiveXX")
+=== mutmut_10
+-        raise ValueError("weight and distance must be positive")
++        raise ValueError("WEIGHT AND DISTANCE MUST BE POSITIVE")
+=== mutmut_13
+-    if weight_kg > 20:
++    if weight_kg >= 20:
+=== mutmut_14
+-    if weight_kg > 20:
++    if weight_kg > 21:
+=== mutmut_18
+-    elif weight_kg > 5:
++    elif weight_kg >= 5:
+=== mutmut_19
+-    elif weight_kg > 5:
++    elif weight_kg > 6:
+=== mutmut_23
+-    if distance_km > 500:
++    if distance_km >= 500:
+=== mutmut_24
+-    if distance_km > 500:
++    if distance_km > 501:
+=== mutmut_35
+-    if member and base > 10:
++    if member and base >= 10:
+=== mutmut_36
+-    if member and base > 10:
++    if member and base > 11:
+=== mutmut_44
+-    return round(base, 2)
++    return round(base, 3)
