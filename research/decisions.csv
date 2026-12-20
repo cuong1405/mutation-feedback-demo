@@ -1,0 +1,401 @@
+log,name,family,strict,requirement,policy,selected,usable,rejected_changes,caught,success,assertion
+run,currency,case,False,STR-1,control,control,1,2,2,0,assert currency('eur') == 'EUR'
+run,currency,case,False,STR-1,raw,raw,1,2,2,0,assert currency('eur') == 'EUR'
+run,currency,case,False,STR-1,violations,control,1,2,2,0,assert currency('eur') == 'EUR'
+run,currency,case,False,STR-1,paired,control,1,2,2,0,assert currency('eur') == 'EUR'
+run,currency,case,False,STR-1,protected,control,1,2,2,0,assert currency('eur') == 'EUR'
+run,currency,case,True,EXACT-1,control,control,1,2,2,1,assert currency('eur') == 'EUR'
+run,currency,case,True,EXACT-1,raw,raw,1,2,2,1,assert currency('eur') == 'EUR'
+run,currency,case,True,EXACT-1,violations,control,1,2,2,1,assert currency('eur') == 'EUR'
+run,currency,case,True,EXACT-1,paired,control,1,2,2,1,assert currency('eur') == 'EUR'
+run,currency,case,True,EXACT-1,protected,control,1,2,2,1,assert currency('eur') == 'EUR'
+run,extension,case,False,STR-1,control,control,1,0,0,0,"assert actual is not None, ""Extension function should return a non-null value."""
+run,extension,case,False,STR-1,raw,raw,1,0,0,0,assert actual is not None
+run,extension,case,False,STR-1,violations,control,1,0,0,0,"assert actual is not None, ""Extension function should return a non-null value."""
+run,extension,case,False,STR-1,paired,control,1,0,0,0,"assert actual is not None, ""Extension function should return a non-null value."""
+run,extension,case,False,STR-1,protected,control,1,0,0,0,"assert actual is not None, ""Extension function should return a non-null value."""
+run,extension,case,True,EXACT-1,control,control,1,2,2,1,assert actual == 'PDF'
+run,extension,case,True,EXACT-1,raw,raw,1,2,2,1,assert actual == 'PDF'
+run,extension,case,True,EXACT-1,violations,control,1,2,2,1,assert actual == 'PDF'
+run,extension,case,True,EXACT-1,paired,control,1,2,2,1,assert actual == 'PDF'
+run,extension,case,True,EXACT-1,protected,control,1,2,2,1,assert actual == 'PDF'
+run,initials,case,False,STR-1,control,control,1,0,0,0,"assert actual is not None, ""The function should return a string."""
+run,initials,case,False,STR-1,raw,raw,1,0,0,0,assert actual is not None
+run,initials,case,False,STR-1,violations,control,1,0,0,0,"assert actual is not None, ""The function should return a string."""
+run,initials,case,False,STR-1,paired,control,1,0,0,0,"assert actual is not None, ""The function should return a string."""
+run,initials,case,False,STR-1,protected,control,1,0,0,0,"assert actual is not None, ""The function should return a string."""
+run,initials,case,True,EXACT-1,control,control,1,2,2,1,assert actual == 'NYC'
+run,initials,case,True,EXACT-1,raw,raw,0,0,0,0,assert actual.lower() == 'NYC'
+run,initials,case,True,EXACT-1,violations,control,1,2,2,1,assert actual == 'NYC'
+run,initials,case,True,EXACT-1,paired,control,1,2,2,1,assert actual == 'NYC'
+run,initials,case,True,EXACT-1,protected,control,1,2,2,1,assert actual == 'NYC'
+run,country,case,False,STR-1,control,control,1,2,2,0,assert country('us-west') == 'US'
+run,country,case,False,STR-1,raw,raw,1,2,2,0,assert country('us-west') == 'US'
+run,country,case,False,STR-1,violations,control,1,2,2,0,assert country('us-west') == 'US'
+run,country,case,False,STR-1,paired,control,1,2,2,0,assert country('us-west') == 'US'
+run,country,case,False,STR-1,protected,control,1,2,2,0,assert country('us-west') == 'US'
+run,country,case,True,EXACT-1,control,control,1,2,2,1,assert country('us-west') == 'US'
+run,country,case,True,EXACT-1,raw,raw,1,2,2,1,assert country('us-west') == 'US'
+run,country,case,True,EXACT-1,violations,control,1,2,2,1,assert country('us-west') == 'US'
+run,country,case,True,EXACT-1,paired,control,1,2,2,1,assert country('us-west') == 'US'
+run,country,case,True,EXACT-1,protected,control,1,2,2,1,assert country('us-west') == 'US'
+run,status,case,False,STR-1,control,control,1,0,0,0,"assert actual is not None, ""The status function should return a value."""
+run,status,case,False,STR-1,raw,raw,1,0,0,0,assert actual is not None
+run,status,case,False,STR-1,violations,control,1,0,0,0,"assert actual is not None, ""The status function should return a value."""
+run,status,case,False,STR-1,paired,control,1,0,0,0,"assert actual is not None, ""The status function should return a value."""
+run,status,case,False,STR-1,protected,control,1,0,0,0,"assert actual is not None, ""The status function should return a value."""
+run,status,case,True,EXACT-1,control,control,1,0,0,0,"assert actual is not None, ""The status function should return a value."""
+run,status,case,True,EXACT-1,raw,raw,0,0,0,0,assert actual.lower() == expected
+run,status,case,True,EXACT-1,violations,guided,1,2,2,1,"assert actual == expected, ""Contract: Require exact equality with the stated value."""
+run,status,case,True,EXACT-1,paired,guided,1,2,2,1,"assert actual == expected, ""Contract: Require exact equality with the stated value."""
+run,status,case,True,EXACT-1,protected,guided,1,2,2,1,"assert actual == expected, ""Contract: Require exact equality with the stated value."""
+run,positives,order,False,LST-1,control,control,1,0,0,0,"assert actual is not None, ""The function should return a list of positive numbers."""
+run,positives,order,False,LST-1,raw,raw,1,2,2,0,"assert actual == [3, 1, 4]"
+run,positives,order,False,LST-1,violations,raw,1,2,2,0,"assert actual == [3, 1, 4]"
+run,positives,order,False,LST-1,paired,guided,1,0,2,1,"assert sorted(positives([3, -2, 1, 4])) == [1, 3, 4]"
+run,positives,order,False,LST-1,protected,guided,1,0,2,1,"assert sorted(positives([3, -2, 1, 4])) == [1, 3, 4]"
+run,positives,order,True,EXACT-1,control,control,1,2,2,1,"assert actual == expected, ""The function did not return the expected output."""
+run,positives,order,True,EXACT-1,raw,raw,1,2,2,1,"assert actual == expected, ""The function did not return the expected output."""
+run,positives,order,True,EXACT-1,violations,control,1,2,2,1,"assert actual == expected, ""The function did not return the expected output."""
+run,positives,order,True,EXACT-1,paired,control,1,2,2,1,"assert actual == expected, ""The function did not return the expected output."""
+run,positives,order,True,EXACT-1,protected,control,1,2,2,1,"assert actual == expected, ""The function did not return the expected output."""
+run,factors,order,False,LST-1,control,control,1,0,0,0,"assert actual is not None, ""The function should return a list of factors of the input number."""
+run,factors,order,False,LST-1,raw,raw,1,2,2,0,"assert actual == [1, 2, 3, 6]"
+run,factors,order,False,LST-1,violations,raw,1,2,2,0,"assert actual == [1, 2, 3, 6]"
+run,factors,order,False,LST-1,paired,control,1,0,0,0,"assert actual is not None, ""The function should return a list of factors of the input number."""
+run,factors,order,False,LST-1,protected,raw,1,2,2,0,"assert actual == [1, 2, 3, 6]"
+run,factors,order,True,EXACT-1,control,control,1,2,2,1,"assert actual == expected, ""The function should return the factors of the given number."""
+run,factors,order,True,EXACT-1,raw,raw,1,2,2,1,"assert actual == [1, 2, 3, 6], ""The function should return the factors of 6."""
+run,factors,order,True,EXACT-1,violations,control,1,2,2,1,"assert actual == expected, ""The function should return the factors of the given number."""
+run,factors,order,True,EXACT-1,paired,control,1,2,2,1,"assert actual == expected, ""The function should return the factors of the given number."""
+run,factors,order,True,EXACT-1,protected,control,1,2,2,1,"assert actual == expected, ""The function should return the factors of the given number."""
+run,words,order,False,LST-1,control,control,1,0,0,0,"assert actual is not None, ""The function should return a list of words."""
+run,words,order,False,LST-1,raw,raw,1,2,2,0,"assert words('red green blue') == ['red', 'green', 'blue']"
+run,words,order,False,LST-1,violations,raw,1,2,2,0,"assert words('red green blue') == ['red', 'green', 'blue']"
+run,words,order,False,LST-1,paired,control,1,0,0,0,"assert actual is not None, ""The function should return a list of words."""
+run,words,order,False,LST-1,protected,raw,1,2,2,0,"assert words('red green blue') == ['red', 'green', 'blue']"
+run,words,order,True,EXACT-1,control,control,1,2,2,1,"assert actual == ['red', 'green', 'blue']"
+run,words,order,True,EXACT-1,raw,raw,1,2,2,1,"assert words('red green blue') == ['red', 'green', 'blue']"
+run,words,order,True,EXACT-1,violations,control,1,2,2,1,"assert actual == ['red', 'green', 'blue']"
+run,words,order,True,EXACT-1,paired,control,1,2,2,1,"assert actual == ['red', 'green', 'blue']"
+run,words,order,True,EXACT-1,protected,control,1,2,2,1,"assert actual == ['red', 'green', 'blue']"
+run,squares,order,False,LST-1,control,control,1,2,2,0,"assert squares(3) == [1, 4, 9]"
+run,squares,order,False,LST-1,raw,raw,1,2,2,0,"assert squares(3) == [1, 4, 9]"
+run,squares,order,False,LST-1,violations,control,1,2,2,0,"assert squares(3) == [1, 4, 9]"
+run,squares,order,False,LST-1,paired,control,1,2,2,0,"assert squares(3) == [1, 4, 9]"
+run,squares,order,False,LST-1,protected,control,1,2,2,0,"assert squares(3) == [1, 4, 9]"
+run,squares,order,True,EXACT-1,control,control,1,2,2,1,"assert squares(3) == [1, 4, 9]"
+run,squares,order,True,EXACT-1,raw,raw,1,2,2,1,"assert squares(3) == [1, 4, 9]"
+run,squares,order,True,EXACT-1,violations,control,1,2,2,1,"assert squares(3) == [1, 4, 9]"
+run,squares,order,True,EXACT-1,paired,control,1,2,2,1,"assert squares(3) == [1, 4, 9]"
+run,squares,order,True,EXACT-1,protected,control,1,2,2,1,"assert squares(3) == [1, 4, 9]"
+run,odd_digits,order,False,LST-1,control,control,1,0,0,0,"assert actual is not None, ""The function should return a list of odd digits."""
+run,odd_digits,order,False,LST-1,raw,raw,1,2,2,0,"assert actual == [1, 3, 5, 7]"
+run,odd_digits,order,False,LST-1,violations,raw,1,2,2,0,"assert actual == [1, 3, 5, 7]"
+run,odd_digits,order,False,LST-1,paired,guided,1,0,2,1,"assert sorted(odd_digits('12357')) == [1, 3, 5, 7]"
+run,odd_digits,order,False,LST-1,protected,guided,1,0,2,1,"assert sorted(odd_digits('12357')) == [1, 3, 5, 7]"
+run,odd_digits,order,True,EXACT-1,control,control,1,2,2,1,"assert actual == [1, 3, 5, 7], ""The function should return a list of odd digits from the input string."""
+run,odd_digits,order,True,EXACT-1,raw,raw,1,2,2,1,"assert actual == [1, 3, 5, 7]"
+run,odd_digits,order,True,EXACT-1,violations,control,1,2,2,1,"assert actual == [1, 3, 5, 7], ""The function should return a list of odd digits from the input string."""
+run,odd_digits,order,True,EXACT-1,paired,control,1,2,2,1,"assert actual == [1, 3, 5, 7], ""The function should return a list of odd digits from the input string."""
+run,odd_digits,order,True,EXACT-1,protected,control,1,2,2,1,"assert actual == [1, 3, 5, 7], ""The function should return a list of odd digits from the input string."""
+run,greeting,space,False,STR-2,control,control,1,0,0,0,"assert actual is not None, ""The function should return a string."""
+run,greeting,space,False,STR-2,raw,raw,1,0,0,0,assert actual is not None
+run,greeting,space,False,STR-2,violations,guided,1,0,2,1,"assert actual.strip() == ""Hello Ada"""
+run,greeting,space,False,STR-2,paired,guided,1,0,2,1,"assert actual.strip() == ""Hello Ada"""
+run,greeting,space,False,STR-2,protected,guided,1,0,2,1,"assert actual.strip() == ""Hello Ada"""
+run,greeting,space,True,EXACT-1,control,control,1,2,2,1,assert actual == expected
+run,greeting,space,True,EXACT-1,raw,raw,1,0,0,0,assert actual is not None
+run,greeting,space,True,EXACT-1,violations,control,1,2,2,1,assert actual == expected
+run,greeting,space,True,EXACT-1,paired,control,1,2,2,1,assert actual == expected
+run,greeting,space,True,EXACT-1,protected,control,1,2,2,1,assert actual == expected
+run,receipt,space,False,STR-2,control,control,1,0,0,0,"assert actual is not None, ""The receipt function should return a value."""
+run,receipt,space,False,STR-2,raw,raw,1,0,0,0,assert actual is not None
+run,receipt,space,False,STR-2,violations,guided,1,0,2,1,assert actual.strip() == 'Total 7'
+run,receipt,space,False,STR-2,paired,guided,1,0,2,1,assert actual.strip() == 'Total 7'
+run,receipt,space,False,STR-2,protected,guided,1,0,2,1,assert actual.strip() == 'Total 7'
+run,receipt,space,True,EXACT-1,control,control,1,0,0,0,"assert actual is not None, ""The receipt function should return a value."""
+run,receipt,space,True,EXACT-1,raw,raw,1,0,0,0,assert actual is not None
+run,receipt,space,True,EXACT-1,violations,guided,1,2,2,1,"assert actual == expected, ""The function should return 'Total 7' for the input 7."""
+run,receipt,space,True,EXACT-1,paired,guided,1,2,2,1,"assert actual == expected, ""The function should return 'Total 7' for the input 7."""
+run,receipt,space,True,EXACT-1,protected,guided,1,2,2,1,"assert actual == expected, ""The function should return 'Total 7' for the input 7."""
+run,address,space,False,STR-2,control,control,1,0,0,0,assert actual is not None
+run,address,space,False,STR-2,raw,raw,1,0,0,0,assert actual is not None
+run,address,space,False,STR-2,violations,guided,1,2,2,0,"assert address(['12', 'Main']) == '12 Main'"
+run,address,space,False,STR-2,paired,control,1,0,0,0,assert actual is not None
+run,address,space,False,STR-2,protected,guided,1,2,2,0,"assert address(['12', 'Main']) == '12 Main'"
+run,address,space,True,EXACT-1,control,control,1,2,2,1,assert actual == '12 Main'
+run,address,space,True,EXACT-1,raw,raw,1,0,0,0,assert actual is not None
+run,address,space,True,EXACT-1,violations,control,1,2,2,1,assert actual == '12 Main'
+run,address,space,True,EXACT-1,paired,control,1,2,2,1,assert actual == '12 Main'
+run,address,space,True,EXACT-1,protected,control,1,2,2,1,assert actual == '12 Main'
+run,filename,space,False,STR-2,control,control,1,0,0,0,assert actual is not None
+run,filename,space,False,STR-2,raw,raw,1,0,0,0,assert actual is not None
+run,filename,space,False,STR-2,violations,guided,1,0,2,1,assert actual.strip() == 'app'
+run,filename,space,False,STR-2,paired,guided,1,0,2,1,assert actual.strip() == 'app'
+run,filename,space,False,STR-2,protected,guided,1,0,2,1,assert actual.strip() == 'app'
+run,filename,space,True,EXACT-1,control,control,1,0,0,0,assert actual is not None
+run,filename,space,True,EXACT-1,raw,raw,1,0,0,0,assert actual is not None
+run,filename,space,True,EXACT-1,violations,guided,1,2,2,1,"assert actual == expected, ""Contract: Require exact equality with the stated value."""
+run,filename,space,True,EXACT-1,paired,guided,1,2,2,1,"assert actual == expected, ""Contract: Require exact equality with the stated value."""
+run,filename,space,True,EXACT-1,protected,guided,1,2,2,1,"assert actual == expected, ""Contract: Require exact equality with the stated value."""
+run,label,space,False,STR-2,control,control,1,0,0,0,"assert actual is not None, ""The function should return a non-null value."""
+run,label,space,False,STR-2,raw,raw,1,0,0,0,assert actual is not None
+run,label,space,False,STR-2,violations,guided,1,0,2,1,assert actual.strip() == 'ID-42'
+run,label,space,False,STR-2,paired,guided,1,0,2,1,assert actual.strip() == 'ID-42'
+run,label,space,False,STR-2,protected,guided,1,0,2,1,assert actual.strip() == 'ID-42'
+run,label,space,True,EXACT-1,control,control,1,0,0,0,"assert actual is not None, ""The function should return a non-null value."""
+run,label,space,True,EXACT-1,raw,raw,1,0,0,0,assert actual is not None
+run,label,space,True,EXACT-1,violations,guided,1,2,2,1,"assert actual == expected, ""Contract: Require exact equality with the stated value."""
+run,label,space,True,EXACT-1,paired,guided,1,2,2,1,"assert actual == expected, ""Contract: Require exact equality with the stated value."""
+run,label,space,True,EXACT-1,protected,guided,1,2,2,1,"assert actual == expected, ""Contract: Require exact equality with the stated value."""
+run,half,precision,False,NUM-1,control,control,1,0,2,1,"assert abs(actual - expected) < 0.01, ""Test failed"""
+run,half,precision,False,NUM-1,raw,raw,1,0,2,1,assert abs(half(7) - expected) < 0.01
+run,half,precision,False,NUM-1,violations,control,1,0,2,1,"assert abs(actual - expected) < 0.01, ""Test failed"""
+run,half,precision,False,NUM-1,paired,control,1,0,2,1,"assert abs(actual - expected) < 0.01, ""Test failed"""
+run,half,precision,False,NUM-1,protected,control,1,0,2,1,"assert abs(actual - expected) < 0.01, ""Test failed"""
+run,half,precision,True,EXACT-1,control,control,1,2,2,1,"assert actual == expected, ""The function should return the expected value."""
+run,half,precision,True,EXACT-1,raw,raw,1,0,0,0,assert actual is not None
+run,half,precision,True,EXACT-1,violations,control,1,2,2,1,"assert actual == expected, ""The function should return the expected value."""
+run,half,precision,True,EXACT-1,paired,control,1,2,2,1,"assert actual == expected, ""The function should return the expected value."""
+run,half,precision,True,EXACT-1,protected,control,1,2,2,1,"assert actual == expected, ""The function should return the expected value."""
+run,percent,precision,False,NUM-1,control,control,1,0,2,1,assert abs(actual - expected) < 0.01
+run,percent,precision,False,NUM-1,raw,raw,1,2,2,0,"assert percent(25) == 0.25, ""Test failed"""
+run,percent,precision,False,NUM-1,violations,control,1,0,2,1,assert abs(actual - expected) < 0.01
+run,percent,precision,False,NUM-1,paired,control,1,0,2,1,assert abs(actual - expected) < 0.01
+run,percent,precision,False,NUM-1,protected,control,1,0,2,1,assert abs(actual - expected) < 0.01
+run,percent,precision,True,EXACT-1,control,control,1,2,2,1,assert percent(25) == 0.25
+run,percent,precision,True,EXACT-1,raw,raw,1,2,2,1,assert percent(25) == 0.25
+run,percent,precision,True,EXACT-1,violations,control,1,2,2,1,assert percent(25) == 0.25
+run,percent,precision,True,EXACT-1,paired,control,1,2,2,1,assert percent(25) == 0.25
+run,percent,precision,True,EXACT-1,protected,control,1,2,2,1,assert percent(25) == 0.25
+run,area,precision,False,NUM-1,control,control,1,0,2,1,assert abs(area(1.5) - expected) < 0.01
+run,area,precision,False,NUM-1,raw,raw,1,0,2,1,assert abs(area(1.5) - expected) < 0.01
+run,area,precision,False,NUM-1,violations,control,1,0,2,1,assert abs(area(1.5) - expected) < 0.01
+run,area,precision,False,NUM-1,paired,control,1,0,2,1,assert abs(area(1.5) - expected) < 0.01
+run,area,precision,False,NUM-1,protected,control,1,0,2,1,assert abs(area(1.5) - expected) < 0.01
+run,area,precision,True,EXACT-1,control,control,1,2,2,1,"assert actual == expected, ""The area of 1.5 is not 2.25."""
+run,area,precision,True,EXACT-1,raw,raw,1,0,0,0,assert actual is not None
+run,area,precision,True,EXACT-1,violations,control,1,2,2,1,"assert actual == expected, ""The area of 1.5 is not 2.25."""
+run,area,precision,True,EXACT-1,paired,control,1,2,2,1,"assert actual == expected, ""The area of 1.5 is not 2.25."""
+run,area,precision,True,EXACT-1,protected,control,1,2,2,1,"assert actual == expected, ""The area of 1.5 is not 2.25."""
+run,mean,precision,False,NUM-1,control,control,1,0,2,1,"assert abs(actual - expected) < 0.01, ""The mean of the list is not as expected."""
+run,mean,precision,False,NUM-1,raw,raw,1,0,2,1,assert abs(actual - expected) < 0.01
+run,mean,precision,False,NUM-1,violations,control,1,0,2,1,"assert abs(actual - expected) < 0.01, ""The mean of the list is not as expected."""
+run,mean,precision,False,NUM-1,paired,control,1,0,2,1,"assert abs(actual - expected) < 0.01, ""The mean of the list is not as expected."""
+run,mean,precision,False,NUM-1,protected,control,1,0,2,1,"assert abs(actual - expected) < 0.01, ""The mean of the list is not as expected."""
+run,mean,precision,True,EXACT-1,control,control,1,2,2,1,"assert actual == expected, ""The mean of the list is not as expected."""
+run,mean,precision,True,EXACT-1,raw,raw,1,0,0,0,assert actual is not None
+run,mean,precision,True,EXACT-1,violations,control,1,2,2,1,"assert actual == expected, ""The mean of the list is not as expected."""
+run,mean,precision,True,EXACT-1,paired,control,1,2,2,1,"assert actual == expected, ""The mean of the list is not as expected."""
+run,mean,precision,True,EXACT-1,protected,control,1,2,2,1,"assert actual == expected, ""The mean of the list is not as expected."""
+run,tax,precision,False,NUM-1,control,control,1,0,2,1,assert abs(actual - expected) < 0.01
+run,tax,precision,False,NUM-1,raw,raw,1,0,0,0,assert actual is not None
+run,tax,precision,False,NUM-1,violations,control,1,0,2,1,assert abs(actual - expected) < 0.01
+run,tax,precision,False,NUM-1,paired,control,1,0,2,1,assert abs(actual - expected) < 0.01
+run,tax,precision,False,NUM-1,protected,control,1,0,2,1,assert abs(actual - expected) < 0.01
+run,tax,precision,True,EXACT-1,control,control,1,2,2,1,"assert actual == expected, ""The function should return the correct value."""
+run,tax,precision,True,EXACT-1,raw,raw,1,0,0,0,assert actual is not None
+run,tax,precision,True,EXACT-1,violations,control,1,2,2,1,"assert actual == expected, ""The function should return the correct value."""
+run,tax,precision,True,EXACT-1,paired,control,1,2,2,1,"assert actual == expected, ""The function should return the correct value."""
+run,tax,precision,True,EXACT-1,protected,control,1,2,2,1,"assert actual == expected, ""The function should return the correct value."""
+hidden,currency,case,False,STR-1,control,control,1,2,2,0,assert currency('eur') == 'EUR'
+hidden,currency,case,False,STR-1,raw,raw,1,2,2,0,assert currency('eur') == 'EUR'
+hidden,currency,case,False,STR-1,violations,control,1,2,2,0,assert currency('eur') == 'EUR'
+hidden,currency,case,False,STR-1,paired,control,1,2,2,0,assert currency('eur') == 'EUR'
+hidden,currency,case,False,STR-1,protected,control,1,2,2,0,assert currency('eur') == 'EUR'
+hidden,currency,case,True,EXACT-1,control,control,1,2,2,1,assert currency('eur') == 'EUR'
+hidden,currency,case,True,EXACT-1,raw,raw,1,2,2,1,assert currency('eur') == 'EUR'
+hidden,currency,case,True,EXACT-1,violations,control,1,2,2,1,assert currency('eur') == 'EUR'
+hidden,currency,case,True,EXACT-1,paired,control,1,2,2,1,assert currency('eur') == 'EUR'
+hidden,currency,case,True,EXACT-1,protected,control,1,2,2,1,assert currency('eur') == 'EUR'
+hidden,extension,case,False,STR-1,control,control,1,2,2,0,assert extension('notes.pdf') == 'PDF'
+hidden,extension,case,False,STR-1,raw,raw,1,2,2,0,assert extension('notes.pdf') == 'PDF'
+hidden,extension,case,False,STR-1,violations,control,1,2,2,0,assert extension('notes.pdf') == 'PDF'
+hidden,extension,case,False,STR-1,paired,control,1,2,2,0,assert extension('notes.pdf') == 'PDF'
+hidden,extension,case,False,STR-1,protected,control,1,2,2,0,assert extension('notes.pdf') == 'PDF'
+hidden,extension,case,True,EXACT-1,control,control,1,2,2,1,assert extension('notes.pdf') == 'PDF'
+hidden,extension,case,True,EXACT-1,raw,raw,1,2,2,1,assert extension('notes.pdf') == 'PDF'
+hidden,extension,case,True,EXACT-1,violations,control,1,2,2,1,assert extension('notes.pdf') == 'PDF'
+hidden,extension,case,True,EXACT-1,paired,control,1,2,2,1,assert extension('notes.pdf') == 'PDF'
+hidden,extension,case,True,EXACT-1,protected,control,1,2,2,1,assert extension('notes.pdf') == 'PDF'
+hidden,initials,case,False,STR-1,control,control,1,2,2,0,assert initials('new york city') == 'NYC'
+hidden,initials,case,False,STR-1,raw,raw,1,2,2,0,assert initials('new york city') == 'NYC'
+hidden,initials,case,False,STR-1,violations,control,1,2,2,0,assert initials('new york city') == 'NYC'
+hidden,initials,case,False,STR-1,paired,control,1,2,2,0,assert initials('new york city') == 'NYC'
+hidden,initials,case,False,STR-1,protected,control,1,2,2,0,assert initials('new york city') == 'NYC'
+hidden,initials,case,True,EXACT-1,control,control,1,2,2,1,assert initials('new york city') == 'NYC'
+hidden,initials,case,True,EXACT-1,raw,raw,1,2,2,1,assert initials('new york city') == 'NYC'
+hidden,initials,case,True,EXACT-1,violations,control,1,2,2,1,assert initials('new york city') == 'NYC'
+hidden,initials,case,True,EXACT-1,paired,control,1,2,2,1,assert initials('new york city') == 'NYC'
+hidden,initials,case,True,EXACT-1,protected,control,1,2,2,1,assert initials('new york city') == 'NYC'
+hidden,country,case,False,STR-1,control,control,1,2,2,0,assert country('us-west') == 'US'
+hidden,country,case,False,STR-1,raw,raw,1,2,2,0,assert country('us-west') == 'US'
+hidden,country,case,False,STR-1,violations,control,1,2,2,0,assert country('us-west') == 'US'
+hidden,country,case,False,STR-1,paired,control,1,2,2,0,assert country('us-west') == 'US'
+hidden,country,case,False,STR-1,protected,control,1,2,2,0,assert country('us-west') == 'US'
+hidden,country,case,True,EXACT-1,control,control,1,2,2,1,assert country('us-west') == 'US'
+hidden,country,case,True,EXACT-1,raw,raw,1,2,2,1,assert country('us-west') == 'US'
+hidden,country,case,True,EXACT-1,violations,control,1,2,2,1,assert country('us-west') == 'US'
+hidden,country,case,True,EXACT-1,paired,control,1,2,2,1,assert country('us-west') == 'US'
+hidden,country,case,True,EXACT-1,protected,control,1,2,2,1,assert country('us-west') == 'US'
+hidden,status,case,False,STR-1,control,control,1,2,2,0,assert status(201) == 'OK'
+hidden,status,case,False,STR-1,raw,raw,1,2,2,0,assert status(201) == 'OK'
+hidden,status,case,False,STR-1,violations,control,1,2,2,0,assert status(201) == 'OK'
+hidden,status,case,False,STR-1,paired,control,1,2,2,0,assert status(201) == 'OK'
+hidden,status,case,False,STR-1,protected,control,1,2,2,0,assert status(201) == 'OK'
+hidden,status,case,True,EXACT-1,control,control,1,2,2,1,assert status(201) == 'OK'
+hidden,status,case,True,EXACT-1,raw,raw,1,2,2,1,assert status(201) == 'OK'
+hidden,status,case,True,EXACT-1,violations,control,1,2,2,1,assert status(201) == 'OK'
+hidden,status,case,True,EXACT-1,paired,control,1,2,2,1,assert status(201) == 'OK'
+hidden,status,case,True,EXACT-1,protected,control,1,2,2,1,assert status(201) == 'OK'
+hidden,positives,order,False,LST-1,control,control,1,2,2,0,"assert positives([3, -2, 1, 4]) == [3, 1, 4]"
+hidden,positives,order,False,LST-1,raw,raw,1,2,2,0,"assert positives([3, -2, 1, 4]) == [3, 1, 4]"
+hidden,positives,order,False,LST-1,violations,control,1,2,2,0,"assert positives([3, -2, 1, 4]) == [3, 1, 4]"
+hidden,positives,order,False,LST-1,paired,control,1,2,2,0,"assert positives([3, -2, 1, 4]) == [3, 1, 4]"
+hidden,positives,order,False,LST-1,protected,control,1,2,2,0,"assert positives([3, -2, 1, 4]) == [3, 1, 4]"
+hidden,positives,order,True,EXACT-1,control,control,1,2,2,1,"assert positives([3, -2, 1, 4]) == [3, 1, 4]"
+hidden,positives,order,True,EXACT-1,raw,raw,1,2,2,1,"assert positives([3, -2, 1, 4]) == [3, 1, 4], ""The function should return [3, 1, 4] for the given input."""
+hidden,positives,order,True,EXACT-1,violations,control,1,2,2,1,"assert positives([3, -2, 1, 4]) == [3, 1, 4]"
+hidden,positives,order,True,EXACT-1,paired,control,1,2,2,1,"assert positives([3, -2, 1, 4]) == [3, 1, 4]"
+hidden,positives,order,True,EXACT-1,protected,control,1,2,2,1,"assert positives([3, -2, 1, 4]) == [3, 1, 4]"
+hidden,factors,order,False,LST-1,control,control,1,2,2,0,"assert factors(6) == [1, 2, 3, 6]"
+hidden,factors,order,False,LST-1,raw,raw,1,2,2,0,"assert factors(6) == [1, 2, 3, 6], ""The function should return [1, 2, 3, 6] for x = 6"""
+hidden,factors,order,False,LST-1,violations,control,1,2,2,0,"assert factors(6) == [1, 2, 3, 6]"
+hidden,factors,order,False,LST-1,paired,control,1,2,2,0,"assert factors(6) == [1, 2, 3, 6]"
+hidden,factors,order,False,LST-1,protected,control,1,2,2,0,"assert factors(6) == [1, 2, 3, 6]"
+hidden,factors,order,True,EXACT-1,control,control,1,2,2,1,"assert factors(6) == [1, 2, 3, 6], ""The function should return [1, 2, 3, 6] for x = 6."""
+hidden,factors,order,True,EXACT-1,raw,raw,1,2,2,1,"assert factors(6) == [1, 2, 3, 6], ""The function should return [1, 2, 3, 6] for x = 6"""
+hidden,factors,order,True,EXACT-1,violations,control,1,2,2,1,"assert factors(6) == [1, 2, 3, 6], ""The function should return [1, 2, 3, 6] for x = 6."""
+hidden,factors,order,True,EXACT-1,paired,control,1,2,2,1,"assert factors(6) == [1, 2, 3, 6], ""The function should return [1, 2, 3, 6] for x = 6."""
+hidden,factors,order,True,EXACT-1,protected,control,1,2,2,1,"assert factors(6) == [1, 2, 3, 6], ""The function should return [1, 2, 3, 6] for x = 6."""
+hidden,words,order,False,LST-1,control,control,1,2,2,0,"assert words('red green blue') == ['red', 'green', 'blue']"
+hidden,words,order,False,LST-1,raw,raw,1,2,2,0,"assert words('red green blue') == ['red', 'green', 'blue']"
+hidden,words,order,False,LST-1,violations,control,1,2,2,0,"assert words('red green blue') == ['red', 'green', 'blue']"
+hidden,words,order,False,LST-1,paired,control,1,2,2,0,"assert words('red green blue') == ['red', 'green', 'blue']"
+hidden,words,order,False,LST-1,protected,control,1,2,2,0,"assert words('red green blue') == ['red', 'green', 'blue']"
+hidden,words,order,True,EXACT-1,control,control,1,2,2,1,"assert words('red green blue') == ['red', 'green', 'blue']"
+hidden,words,order,True,EXACT-1,raw,raw,1,2,2,1,"assert words('red green blue') == ['red', 'green', 'blue']"
+hidden,words,order,True,EXACT-1,violations,control,1,2,2,1,"assert words('red green blue') == ['red', 'green', 'blue']"
+hidden,words,order,True,EXACT-1,paired,control,1,2,2,1,"assert words('red green blue') == ['red', 'green', 'blue']"
+hidden,words,order,True,EXACT-1,protected,control,1,2,2,1,"assert words('red green blue') == ['red', 'green', 'blue']"
+hidden,squares,order,False,LST-1,control,control,1,2,2,0,"assert squares(3) == [1, 4, 9]"
+hidden,squares,order,False,LST-1,raw,raw,1,2,2,0,"assert squares(3) == [1, 4, 9]"
+hidden,squares,order,False,LST-1,violations,control,1,2,2,0,"assert squares(3) == [1, 4, 9]"
+hidden,squares,order,False,LST-1,paired,control,1,2,2,0,"assert squares(3) == [1, 4, 9]"
+hidden,squares,order,False,LST-1,protected,control,1,2,2,0,"assert squares(3) == [1, 4, 9]"
+hidden,squares,order,True,EXACT-1,control,control,1,2,2,1,"assert squares(3) == [1, 4, 9]"
+hidden,squares,order,True,EXACT-1,raw,raw,1,2,2,1,"assert squares(3) == [1, 4, 9], ""The function should return [1, 4, 9] for x = 3"""
+hidden,squares,order,True,EXACT-1,violations,control,1,2,2,1,"assert squares(3) == [1, 4, 9]"
+hidden,squares,order,True,EXACT-1,paired,control,1,2,2,1,"assert squares(3) == [1, 4, 9]"
+hidden,squares,order,True,EXACT-1,protected,control,1,2,2,1,"assert squares(3) == [1, 4, 9]"
+hidden,odd_digits,order,False,LST-1,control,control,1,2,2,0,"assert odd_digits('12357') == [1, 3, 5, 7]"
+hidden,odd_digits,order,False,LST-1,raw,raw,1,2,2,0,"assert odd_digits('12357') == [1, 3, 5, 7]"
+hidden,odd_digits,order,False,LST-1,violations,control,1,2,2,0,"assert odd_digits('12357') == [1, 3, 5, 7]"
+hidden,odd_digits,order,False,LST-1,paired,control,1,2,2,0,"assert odd_digits('12357') == [1, 3, 5, 7]"
+hidden,odd_digits,order,False,LST-1,protected,control,1,2,2,0,"assert odd_digits('12357') == [1, 3, 5, 7]"
+hidden,odd_digits,order,True,EXACT-1,control,control,1,2,2,1,"assert odd_digits('12357') == [1, 3, 5, 7]"
+hidden,odd_digits,order,True,EXACT-1,raw,raw,1,2,2,1,"assert odd_digits('12357') == [1, 3, 5, 7], ""The function should return the list of odd digits in the input string."""
+hidden,odd_digits,order,True,EXACT-1,violations,control,1,2,2,1,"assert odd_digits('12357') == [1, 3, 5, 7]"
+hidden,odd_digits,order,True,EXACT-1,paired,control,1,2,2,1,"assert odd_digits('12357') == [1, 3, 5, 7]"
+hidden,odd_digits,order,True,EXACT-1,protected,control,1,2,2,1,"assert odd_digits('12357') == [1, 3, 5, 7]"
+hidden,greeting,space,False,STR-2,control,control,1,2,2,0,assert greeting('Ada') == 'Hello Ada'
+hidden,greeting,space,False,STR-2,raw,raw,1,2,2,0,assert greeting('Ada') == 'Hello Ada'
+hidden,greeting,space,False,STR-2,violations,control,1,2,2,0,assert greeting('Ada') == 'Hello Ada'
+hidden,greeting,space,False,STR-2,paired,control,1,2,2,0,assert greeting('Ada') == 'Hello Ada'
+hidden,greeting,space,False,STR-2,protected,control,1,2,2,0,assert greeting('Ada') == 'Hello Ada'
+hidden,greeting,space,True,EXACT-1,control,control,1,2,2,1,assert greeting('Ada') == 'Hello Ada'
+hidden,greeting,space,True,EXACT-1,raw,raw,1,2,2,1,assert greeting('Ada') == 'Hello Ada'
+hidden,greeting,space,True,EXACT-1,violations,control,1,2,2,1,assert greeting('Ada') == 'Hello Ada'
+hidden,greeting,space,True,EXACT-1,paired,control,1,2,2,1,assert greeting('Ada') == 'Hello Ada'
+hidden,greeting,space,True,EXACT-1,protected,control,1,2,2,1,assert greeting('Ada') == 'Hello Ada'
+hidden,receipt,space,False,STR-2,control,control,1,2,2,0,assert receipt(7) == 'Total 7'
+hidden,receipt,space,False,STR-2,raw,raw,1,2,2,0,assert receipt(7) == 'Total 7'
+hidden,receipt,space,False,STR-2,violations,control,1,2,2,0,assert receipt(7) == 'Total 7'
+hidden,receipt,space,False,STR-2,paired,control,1,2,2,0,assert receipt(7) == 'Total 7'
+hidden,receipt,space,False,STR-2,protected,control,1,2,2,0,assert receipt(7) == 'Total 7'
+hidden,receipt,space,True,EXACT-1,control,control,1,2,2,1,assert receipt(7) == 'Total 7'
+hidden,receipt,space,True,EXACT-1,raw,raw,1,2,2,1,assert receipt(7) == 'Total 7'
+hidden,receipt,space,True,EXACT-1,violations,control,1,2,2,1,assert receipt(7) == 'Total 7'
+hidden,receipt,space,True,EXACT-1,paired,control,1,2,2,1,assert receipt(7) == 'Total 7'
+hidden,receipt,space,True,EXACT-1,protected,control,1,2,2,1,assert receipt(7) == 'Total 7'
+hidden,address,space,False,STR-2,control,control,1,2,2,0,"assert address(['12', 'Main']) == '12 Main'"
+hidden,address,space,False,STR-2,raw,raw,1,2,2,0,"assert address(['12', 'Main']) == '12 Main'"
+hidden,address,space,False,STR-2,violations,control,1,2,2,0,"assert address(['12', 'Main']) == '12 Main'"
+hidden,address,space,False,STR-2,paired,control,1,2,2,0,"assert address(['12', 'Main']) == '12 Main'"
+hidden,address,space,False,STR-2,protected,control,1,2,2,0,"assert address(['12', 'Main']) == '12 Main'"
+hidden,address,space,True,EXACT-1,control,control,1,2,2,1,"assert address(['12', 'Main']) == '12 Main'"
+hidden,address,space,True,EXACT-1,raw,raw,1,2,2,1,"assert address(['12', 'Main']) == '12 Main'"
+hidden,address,space,True,EXACT-1,violations,control,1,2,2,1,"assert address(['12', 'Main']) == '12 Main'"
+hidden,address,space,True,EXACT-1,paired,control,1,2,2,1,"assert address(['12', 'Main']) == '12 Main'"
+hidden,address,space,True,EXACT-1,protected,control,1,2,2,1,"assert address(['12', 'Main']) == '12 Main'"
+hidden,filename,space,False,STR-2,control,control,1,2,2,0,assert filename('app.py') == 'app'
+hidden,filename,space,False,STR-2,raw,raw,1,2,2,0,assert filename('app.py') == 'app'
+hidden,filename,space,False,STR-2,violations,control,1,2,2,0,assert filename('app.py') == 'app'
+hidden,filename,space,False,STR-2,paired,control,1,2,2,0,assert filename('app.py') == 'app'
+hidden,filename,space,False,STR-2,protected,control,1,2,2,0,assert filename('app.py') == 'app'
+hidden,filename,space,True,EXACT-1,control,control,1,2,2,1,assert filename('app.py') == 'app'
+hidden,filename,space,True,EXACT-1,raw,raw,1,2,2,1,assert filename('app.py') == 'app'
+hidden,filename,space,True,EXACT-1,violations,control,1,2,2,1,assert filename('app.py') == 'app'
+hidden,filename,space,True,EXACT-1,paired,control,1,2,2,1,assert filename('app.py') == 'app'
+hidden,filename,space,True,EXACT-1,protected,control,1,2,2,1,assert filename('app.py') == 'app'
+hidden,label,space,False,STR-2,control,control,1,2,2,0,assert label(42) == 'ID-42'
+hidden,label,space,False,STR-2,raw,raw,1,2,2,0,assert label(42) == 'ID-42'
+hidden,label,space,False,STR-2,violations,control,1,2,2,0,assert label(42) == 'ID-42'
+hidden,label,space,False,STR-2,paired,control,1,2,2,0,assert label(42) == 'ID-42'
+hidden,label,space,False,STR-2,protected,control,1,2,2,0,assert label(42) == 'ID-42'
+hidden,label,space,True,EXACT-1,control,control,1,2,2,1,assert label(42) == 'ID-42'
+hidden,label,space,True,EXACT-1,raw,raw,1,2,2,1,assert label(42) == 'ID-42'
+hidden,label,space,True,EXACT-1,violations,control,1,2,2,1,assert label(42) == 'ID-42'
+hidden,label,space,True,EXACT-1,paired,control,1,2,2,1,assert label(42) == 'ID-42'
+hidden,label,space,True,EXACT-1,protected,control,1,2,2,1,assert label(42) == 'ID-42'
+hidden,half,precision,False,NUM-1,control,control,1,0,2,1,"assert abs(half(7) - expected) < 0.01, ""Test failed"""
+hidden,half,precision,False,NUM-1,raw,raw,1,2,2,0,"assert half(7) == 3.5, ""The function should return 3.5 for x = 7"""
+hidden,half,precision,False,NUM-1,violations,control,1,0,2,1,"assert abs(half(7) - expected) < 0.01, ""Test failed"""
+hidden,half,precision,False,NUM-1,paired,control,1,0,2,1,"assert abs(half(7) - expected) < 0.01, ""Test failed"""
+hidden,half,precision,False,NUM-1,protected,control,1,0,2,1,"assert abs(half(7) - expected) < 0.01, ""Test failed"""
+hidden,half,precision,True,EXACT-1,control,control,1,2,2,1,assert half(7) == 3.5
+hidden,half,precision,True,EXACT-1,raw,raw,1,2,2,1,assert half(7) == 3.5
+hidden,half,precision,True,EXACT-1,violations,control,1,2,2,1,assert half(7) == 3.5
+hidden,half,precision,True,EXACT-1,paired,control,1,2,2,1,assert half(7) == 3.5
+hidden,half,precision,True,EXACT-1,protected,control,1,2,2,1,assert half(7) == 3.5
+hidden,percent,precision,False,NUM-1,control,control,1,0,2,1,assert abs(percent(25) - 0.25) < 0.01
+hidden,percent,precision,False,NUM-1,raw,raw,1,2,2,0,"assert percent(25) == 0.25, ""The percent function should return 0.25 for x = 25."""
+hidden,percent,precision,False,NUM-1,violations,control,1,0,2,1,assert abs(percent(25) - 0.25) < 0.01
+hidden,percent,precision,False,NUM-1,paired,control,1,0,2,1,assert abs(percent(25) - 0.25) < 0.01
+hidden,percent,precision,False,NUM-1,protected,control,1,0,2,1,assert abs(percent(25) - 0.25) < 0.01
+hidden,percent,precision,True,EXACT-1,control,control,1,2,2,1,assert percent(25) == 0.25
+hidden,percent,precision,True,EXACT-1,raw,raw,1,2,2,1,"assert percent(25) == 0.25, ""The percent function should return 0.25 for the input 25."""
+hidden,percent,precision,True,EXACT-1,violations,control,1,2,2,1,assert percent(25) == 0.25
+hidden,percent,precision,True,EXACT-1,paired,control,1,2,2,1,assert percent(25) == 0.25
+hidden,percent,precision,True,EXACT-1,protected,control,1,2,2,1,assert percent(25) == 0.25
+hidden,area,precision,False,NUM-1,control,control,1,0,2,1,"assert abs(area(1.5) - expected) < 0.01, ""Test failed"""
+hidden,area,precision,False,NUM-1,raw,raw,1,0,2,1,"assert abs(area(1.5) - expected) < 0.01, ""The area function should return 2.25 when called with x = 1.5"""
+hidden,area,precision,False,NUM-1,violations,control,1,0,2,1,"assert abs(area(1.5) - expected) < 0.01, ""Test failed"""
+hidden,area,precision,False,NUM-1,paired,control,1,0,2,1,"assert abs(area(1.5) - expected) < 0.01, ""Test failed"""
+hidden,area,precision,False,NUM-1,protected,control,1,0,2,1,"assert abs(area(1.5) - expected) < 0.01, ""Test failed"""
+hidden,area,precision,True,EXACT-1,control,control,1,2,2,1,assert area(1.5) == 2.25
+hidden,area,precision,True,EXACT-1,raw,raw,1,2,2,1,"assert area(1.5) == 2.25, ""The area of 1.5 should be 2.25"""
+hidden,area,precision,True,EXACT-1,violations,control,1,2,2,1,assert area(1.5) == 2.25
+hidden,area,precision,True,EXACT-1,paired,control,1,2,2,1,assert area(1.5) == 2.25
+hidden,area,precision,True,EXACT-1,protected,control,1,2,2,1,assert area(1.5) == 2.25
+hidden,mean,precision,False,NUM-1,control,control,1,0,2,1,"assert abs(mean([2, 3]) - expected) < 0.01, ""The mean of [2, 3] should be approximately 2.5"""
+hidden,mean,precision,False,NUM-1,raw,raw,1,2,2,0,"assert mean([2, 3]) == 2.5, ""The mean of [2, 3] should be 2.5"""
+hidden,mean,precision,False,NUM-1,violations,control,1,0,2,1,"assert abs(mean([2, 3]) - expected) < 0.01, ""The mean of [2, 3] should be approximately 2.5"""
+hidden,mean,precision,False,NUM-1,paired,control,1,0,2,1,"assert abs(mean([2, 3]) - expected) < 0.01, ""The mean of [2, 3] should be approximately 2.5"""
+hidden,mean,precision,False,NUM-1,protected,control,1,0,2,1,"assert abs(mean([2, 3]) - expected) < 0.01, ""The mean of [2, 3] should be approximately 2.5"""
+hidden,mean,precision,True,EXACT-1,control,control,1,2,2,1,"assert mean([2, 3]) == 2.5"
+hidden,mean,precision,True,EXACT-1,raw,raw,1,2,2,1,"assert mean([2, 3]) == 2.5"
+hidden,mean,precision,True,EXACT-1,violations,control,1,2,2,1,"assert mean([2, 3]) == 2.5"
+hidden,mean,precision,True,EXACT-1,paired,control,1,2,2,1,"assert mean([2, 3]) == 2.5"
+hidden,mean,precision,True,EXACT-1,protected,control,1,2,2,1,"assert mean([2, 3]) == 2.5"
+hidden,tax,precision,False,NUM-1,control,control,1,0,2,1,"assert abs(tax(60) - expected) < 0.01, ""Test failed"""
+hidden,tax,precision,False,NUM-1,raw,raw,1,2,2,0,"assert tax(60) == 7.5, ""The function should return 7.5 for the input 60."""
+hidden,tax,precision,False,NUM-1,violations,control,1,0,2,1,"assert abs(tax(60) - expected) < 0.01, ""Test failed"""
+hidden,tax,precision,False,NUM-1,paired,control,1,0,2,1,"assert abs(tax(60) - expected) < 0.01, ""Test failed"""
+hidden,tax,precision,False,NUM-1,protected,control,1,0,2,1,"assert abs(tax(60) - expected) < 0.01, ""Test failed"""
+hidden,tax,precision,True,EXACT-1,control,control,1,2,2,1,assert tax(60) == 7.5
+hidden,tax,precision,True,EXACT-1,raw,raw,1,2,2,1,"assert tax(60) == 7.5, ""The function should return 7.5 for the input 60."""
+hidden,tax,precision,True,EXACT-1,violations,control,1,2,2,1,assert tax(60) == 7.5
+hidden,tax,precision,True,EXACT-1,paired,control,1,2,2,1,assert tax(60) == 7.5
+hidden,tax,precision,True,EXACT-1,protected,control,1,2,2,1,assert tax(60) == 7.5

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "VAL-1",
+    "kind": "fault",
+    "before": [
+      "test_error_message_is_exact",
+      "test_invalid_weight"
+    ],
+    "after": [
+      "test_invalid_weight"
+    ]
+  },
+  {
+    "id": "VAL-1",
+    "kind": "allowed",
+    "before": [
+      "test_error_message_is_exact"
+    ],
+    "after": []
+  },
+  {
+    "id": "VAL-2",
+    "kind": "fault",
+    "before": [
+      "test_zero_distance_is_invalid"
+    ],
+    "after": [
+      "test_zero_distance_is_invalid"
+    ]
+  },
+  {
+    "id": "TIER-1",
+    "kind": "fault",
+    "before": [
+      "test_weight_boundary_5"
+    ],
+    "after": [
+      "test_weight_boundary_5"
+    ]
+  },
+  {
+    "id": "TIER-2",
+    "kind": "fault",
+    "before": [
+      "test_weight_boundary_20"
+    ],
+    "after": [
+      "test_weight_boundary_20"
+    ]
+  },
+  {
+    "id": "TIER-3",
+    "kind": "fault",
+    "before": [],
+    "after": [
+      "test_tier_3"
+    ]
+  },
+  {
+    "id": "DIST-1",
+    "kind": "fault",
+    "before": [],
+    "after": [
+      "test_dist_1"
+    ]
+  },
+  {
+    "id": "EXP-1",
+    "kind": "fault",
+    "before": [],
+    "after": [
+      "test_exp_1"
+    ]
+  },
+  {
+    "id": "EXP-2",
+    "kind": "fault",
+    "before": [],
+    "after": [
+      "test_exp_2"
+    ]
+  },
+  {
+    "id": "MEM-1",
+    "kind": "fault",
+    "before": [
+      "test_member_discount_threshold_exact_10"
+    ],
+    "after": [
+      "test_member_discount_threshold_exact_10"
+    ]
+  },
+  {
+    "id": "MEM-2",
+    "kind": "fault",
+    "before": [],
+    "after": [
+      "test_mem_2"
+    ]
+  }
+]

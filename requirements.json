@@ -1,0 +1,21 @@
+{
+  "shipping": [
+    {"id":"VAL-1","shall":"Nonpositive weight raises ValueError. Message wording is unrestricted.","input":[0,100],"raises":"ValueError","fault":["weight_kg <= 0","weight_kg < 0"],"allowed":["weight and distance must be positive","Expected positive dimensions"]},
+    {"id":"VAL-2","shall":"Nonpositive distance raises ValueError. Message wording is unrestricted.","input":[1,0],"raises":"ValueError","fault":["distance_km <= 0","distance_km < 0"]},
+    {"id":"TIER-1","shall":"At 5 kg the base price remains EUR 5.","input":[5,100],"euros":5,"fault":["weight_kg > 5","weight_kg >= 5"]},
+    {"id":"TIER-2","shall":"At 20 kg the base price is EUR 9.","input":[20,100],"euros":9,"fault":["weight_kg > 20","weight_kg >= 20"]},
+    {"id":"TIER-3","shall":"Fractional weights above 5 kg enter the next tier.","input":[5.1,100],"euros":9,"fault":["elif weight_kg > 5","elif int(weight_kg) > 5"]},
+    {"id":"DIST-1","shall":"Charge one cent per km beyond 500 km, including fractions before rounding.","input":[2,502.8],"euros":5.03,"fault":["distance_km - 500","int(distance_km) - 500"]},
+    {"id":"EXP-1","shall":"Express adds 50 percent to heavy orders too.","input":[24,200,true],"euros":22.5,"fault":["if express:","if express and weight_kg <= 20:"]},
+    {"id":"EXP-2","shall":"Express multiplies the distance surcharge too.","input":[3,700,true],"euros":10.5,"fault":["if express:","if express and distance_km <= 500:"]},
+    {"id":"MEM-1","shall":"Membership gives EUR 2 off strictly above EUR 10.","input":[1,1000,false,true],"euros":10,"fault":["member and base > 10","member and base >= 10"]},
+    {"id":"MEM-2","shall":"Evaluate the discount after express pricing.","input":[8,200,true,true],"euros":11.5,"fault":["if member and base > 10","if member and not express and base > 10"]}
+  ],
+  "outputs": {
+    "case":{"id":"STR-1","shall":"Ignore letter case only.","variation":"lowercase","violation":"prefix"},
+    "order":{"id":"LST-1","shall":"Order is arbitrary. Preserve all items and counts.","variation":"reverse","violation":"drop_first"},
+    "space":{"id":"STR-2","shall":"Ignore leading and trailing whitespace only.","variation":"pad","violation":"prefix"},
+    "precision":{"id":"NUM-1","shall":"Allow absolute error up to 0.01.","variation":"offset_small","violation":"offset_large"}
+  },
+  "strict":{"id":"EXACT-1","shall":"Require exact equality with the given value. All listed representation changes are faults."}
+}
